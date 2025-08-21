@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eirth's Kies - Toko Kue</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>Eirth's Kies</h1>
+    <nav>
+      <a href="#produk">Produk</a>
+      <a href="#testimoni">Testimoni</a>
+      <a href="#kontak">Kontak</a>
+    </nav>
+  </header>
+
+  <!-- Slider Produk -->
+  <section id="produk" class="slider">
+    <h2>Produk Terlaris</h2>
+    <div class="slider-container">
+      <div class="slide"><img src="images/cake1.svg" alt="Cake 1"><p>Cake Coklat</p></div>
+      <div class="slide"><img src="images/cake2.svg" alt="Cake 2"><p>Cake Keju</p></div>
+      <div class="slide"><img src="images/cake3.svg" alt="Cake 3"><p>Cake Stroberi</p></div>
+      <div class="slide"><img src="images/cake4.svg" alt="Cake 4"><p>Cake Vanilla</p></div>
+      <div class="slide"><img src="images/cake5.svg" alt="Cake 5"><p>Cake Red Velvet</p></div>
+    </div>
+    <button class="prev">❮</button>
+    <button class="next">❯</button>
+  </section>
+
+  <!-- Keranjang & Checkout -->
+  <section class="shop">
+    <button id="addCart">+ Tambahkan ke Keranjang</button>
+    <button id="checkout">Checkout</button>
+    <p id="cartStatus">Keranjang kosong</p>
+  </section>
+
+  <!-- Testimoni -->
+  <section id="testimoni">
+    <h2>Testimoni Pelanggan</h2>
+    <div id="testimoniList">
+      <p>"Kuenya enak banget, lembut dan manis pas!" - Sinta</p>
+      <p>"Pelayanan ramah dan cepat." - Andi</p>
+    </div>
+
+    <h3>Tulis Testimoni Anda</h3>
+    <form id="testimoniForm">
+      <input type="text" id="nama" placeholder="Nama" required>
+      <textarea id="pesan" placeholder="Tulis testimoni..." required></textarea>
+      <button type="submit">Kirim</button>
+    </form>
+  </section>
+
+  <!-- Kritik & Saran -->
+  <section id="kontak">
+    <h2>Kritik & Saran</h2>
+    <form>
+      <input type="text" placeholder="Nama" required>
+      <input type="email" placeholder="Email" required>
+      <textarea placeholder="Tuliskan kritik dan saran..." required></textarea>
+      <button type="submit">Kirim</button>
+    </form>
+  </section>
+
+  <!-- Alamat -->
+  <footer>
+    <p>Alamat Toko: Jl. Osaka fake, Jempang</p>
+    <p>&copy; 2025 Eirth's Kies</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

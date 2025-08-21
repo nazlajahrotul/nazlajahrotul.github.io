@@ -1,0 +1,85 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #fff;
+  color: #300000;
+}
+
+header {
+  background: #800000;
+  color: white;
+  padding: 1rem;
+  text-align: center;
+}
+
+header nav a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+}
+
+.slider {
+  text-align: center;
+  margin: 2rem 0;
+}
+
+.slider-container {
+  display: flex;
+  overflow: hidden;
+  width: 80%;
+  margin: auto;
+}
+
+.slide {
+  min-width: 100%;
+  transition: transform 0.5s ease;
+}
+
+.slide img {
+  width: 200px;
+  height: auto;
+}
+
+.prev, .next {
+  background: #800000;
+  color: white;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+  margin: 10px;
+  border-radius: 50%;
+}
+
+.shop {
+  text-align: center;
+  margin: 2rem 0;
+}
+
+button {
+  background: #800000;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  margin: 5px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+button:hover {
+  background: #a00000;
+}
+
+#testimoni, #kontak {
+  padding: 1rem;
+  margin: 2rem;
+  background: #f8f8f8;
+  border-radius: 10px;
+}
+
+footer {
+  background: #800000;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+  margin-top: 2rem;
+}
